@@ -1,4 +1,4 @@
-.App {
+/* .App {
   text-align: center;
 }
 
@@ -35,4 +35,106 @@
   to {
     transform: rotate(360deg);
   }
+} */
+
+/* === GLOBAL STYLES === */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* === HEADER === */
+h1 {
+  text-align: center;
+  background-color: #1976d2;
+  color: white;
+  padding: 20px 0;
+  margin: 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* === NAVBAR === */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background-color: #e3f2fd;
+  padding: 15px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #0d47a1;
+  text-decoration: underline;
+}
+
+/* === FORM CONTAINER === */
+input {
+  display: block;
+  width: 280px;
+  margin: 8px auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  border-color: #1976d2;
+}
+
+/* === BUTTONS === */
+button {
+  display: block;
+  margin: 15px auto;
+  padding: 10px 25px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0d47a1;
+}
+
+/* === ITEM DISPLAY === */
+h2 {
+  text-align: center;
+  font-weight: 500;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 10px auto;
+  padding: 10px;
+  width: 80%;
+  max-width: 500px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* === MESSAGE STYLES === */
+p {
+  text-align: center;
+  color: green;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+p.error {
+  color: red;
 }
